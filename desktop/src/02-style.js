@@ -1,4 +1,5 @@
 // Colours come from the active Hermes theme; every rule is scoped to .qlt.
+// On a light page --pool has a fixed lightness, 3 times the contrast of the empty track: hue alone is not visible on every screen.
 const css = `
 .qlt{height:100%;overflow:auto;container-type:inline-size;font-size:13px;line-height:1.55;overflow-wrap:anywhere;--line:var(--ui-stroke-secondary);--sub:var(--ui-text-secondary);--tint:color-mix(in srgb,var(--ui-accent) 9%,transparent);--tone:var(--ui-accent)}
 .qlt main{max-width:1170px;margin:auto;padding:42px clamp(12px,3cqw,34px) 12px;-webkit-app-region:no-drag}
@@ -13,7 +14,7 @@ const css = `
 .qlt .warn{padding:9px 12px;background:var(--tint);border-left:3px solid var(--ui-accent);margin:9px 0}
 .qlt strong{font-family:var(--digits);font-variant-numeric:tabular-nums}
 .qlt [hidden]{display:none!important}
-.qlt .quotas{--pool:oklch(from color-mix(in oklch,var(--ui-green) 72%,var(--ui-blue)) calc(l + .15) c h);--loss:var(--ui-orange);--blocked:oklch(from color-mix(in srgb,CanvasText 55%,Canvas) calc(l - .12) c h);--empty:color-mix(in srgb,currentColor 11%,transparent);font-variant-numeric:tabular-nums}
+.qlt .quotas{--pool:light-dark(oklch(from color-mix(in oklch,var(--ui-green) 72%,var(--ui-blue)) .58 min(c,.12) h),oklch(from color-mix(in oklch,var(--ui-green) 72%,var(--ui-blue)) calc(l + .15) c h));--loss:var(--ui-orange);--blocked:oklch(from color-mix(in srgb,CanvasText 55%,Canvas) calc(l - .12) c h);--empty:color-mix(in srgb,currentColor 11%,transparent);font-variant-numeric:tabular-nums}
 .qlt .qpanel,.qlt .qheaders{display:grid;grid-template-columns:clamp(120px,18cqw,190px) calc(var(--ring,48px) + 64px) minmax(0,1fr);align-items:center;gap:6px 12px}
 .qlt .qpanel{border-top:1px solid var(--line);padding:9px 0}
 .qlt .qpanel:hover{background:color-mix(in srgb,currentColor 3%,transparent)}

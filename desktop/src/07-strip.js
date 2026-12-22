@@ -103,12 +103,12 @@ function StripSettings({ prefs, look, contracts }) {
 }
 
 const stripCss = `
-.qls{--pool:oklch(from color-mix(in oklch,var(--ui-green) 72%,var(--ui-blue)) calc(l + .15) c h);--loss:var(--ui-orange);--blocked:oklch(from color-mix(in srgb,CanvasText 55%,Canvas) calc(l - .12) c h);--empty:color-mix(in srgb,currentColor 11%,transparent);display:inline-flex;align-items:center;gap:10px;min-width:0;height:100%;padding:0 6px;overflow:hidden;border:0;background:transparent;color:inherit;font-size:11px;font-variant-numeric:tabular-nums;white-space:nowrap;cursor:pointer}
+.qls{--pool:light-dark(oklch(from color-mix(in oklch,var(--ui-green) 72%,var(--ui-blue)) .58 min(c,.12) h),oklch(from color-mix(in oklch,var(--ui-green) 72%,var(--ui-blue)) calc(l + .15) c h));--loss:var(--ui-orange);--blocked:oklch(from color-mix(in srgb,CanvasText 55%,Canvas) calc(l - .12) c h);--empty:color-mix(in srgb,currentColor 11%,transparent);display:inline-flex;align-items:center;gap:10px;min-width:0;height:100%;padding:0 6px;overflow:hidden;border:0;background:transparent;color:inherit;font-size:11px;font-variant-numeric:tabular-nums;white-space:nowrap;cursor:pointer}
 .qls:is(:hover,[data-state=open]){background:var(--chrome-action-hover)}
 .qls span{display:inline-flex;align-items:center;gap:4px;min-width:0}.qls .sName{display:block;overflow:hidden;text-overflow:ellipsis;font-weight:600;color:var(--ui-text-secondary)}
 .qls .sPool{gap:8px}.qls .old{opacity:.5}
 .qls .sBar{position:relative;display:flex;gap:0;flex:none;width:60px;height:12px;border-radius:3px;overflow:hidden;background:var(--empty)}
-.qls .sBar i{flex:none;height:100%}.qls .sFill{background:var(--pool);opacity:.75}.qls .sBlocked{background:var(--blocked)}
+.qls .sBar i{flex:none;height:100%}.qls .sFill{background:var(--pool);opacity:.9}.qls .sBlocked{background:var(--blocked)}
 .qls .sWaste{background:repeating-linear-gradient(120deg,var(--loss) 0 4px,transparent 4px 7px)}
 .qls .sPace{position:absolute;top:0;width:3px;transform:translateX(-50%);background:var(--pace,CanvasText);box-shadow:0 0 0 1px Canvas}
 .qls b{color:var(--foreground,CanvasText);font-weight:650}
