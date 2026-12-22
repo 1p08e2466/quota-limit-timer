@@ -1,0 +1,28 @@
+name: quota-limit-timer
+version: "0.11.0"
+manifest_version: 2
+description: All your AI subscriptions on one simple Desktop page, as timers, so no paid tokens are forgotten.
+requires_hermes: ">=1.0.8"
+license: MIT
+tags: [quota, usage, limits, desktop]
+optional_env:
+  - MISTRAL_VIBE_API_KEY
+  - MISTRAL_API_KEY
+config_schema:
+  contracts:
+    type: list
+    default: []
+    label: Contracts
+    description: >-
+      Extra or changed contracts, one block each. Every sign-in Hermes has is listed without this.
+      See docs/REFERENCE.md, or ask Hermes to use the skill quota-limit-timer:add-contract.
+  announced_resets:
+    type: list
+    default: []
+    label: Announced resets
+    description: >-
+      Resets a service promised outside its own schedule, as for, at and optionally windows, note and url.
+      Forecasts treat each one as a deadline. Ask Hermes to add one, or use hermes quota-limit-timer announce.
+provides_hooks:
+  - post_api_request
+  - post_auxiliary_call
