@@ -103,7 +103,7 @@ function StripSettings({ prefs, look, contracts }) {
 }
 
 const stripCss = `
-.qls{--pool:oklch(.66 .17 243);--loss:var(--ui-orange);--blocked:oklch(from color-mix(in srgb,CanvasText 55%,Canvas) calc(l - .12) c h);--empty:color-mix(in srgb,currentColor 11%,transparent);display:inline-flex;align-items:center;gap:10px;min-width:0;height:100%;padding:0 6px;overflow:hidden;border:0;background:transparent;color:inherit;font-size:11px;font-variant-numeric:tabular-nums;white-space:nowrap;cursor:pointer}
+.qls{--pool:oklch(.70 .155 235);--loss:var(--ui-orange);--blocked:oklch(from color-mix(in srgb,CanvasText 55%,Canvas) calc(l - .12) c h);--empty:color-mix(in srgb,currentColor 11%,transparent);display:inline-flex;align-items:center;gap:10px;min-width:0;height:100%;padding:0 6px;overflow:hidden;border:0;background:transparent;color:inherit;font-size:11px;font-variant-numeric:tabular-nums;white-space:nowrap;cursor:pointer}
 .qls:is(:hover,[data-state=open]){background:var(--chrome-action-hover)}
 .qls span{display:inline-flex;align-items:center;gap:4px;min-width:0}.qls .sName{display:block;overflow:hidden;text-overflow:ellipsis;font-weight:600;color:var(--ui-text-secondary)}
 .qls .sPool{gap:8px}.qls .old{opacity:.5}

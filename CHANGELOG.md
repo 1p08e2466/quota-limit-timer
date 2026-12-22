@@ -1,5 +1,9 @@
 # Changes
 
+## 0.11.3
+
+The balance is sky blue. The Forest colours no longer use purple; the reset timer keeps its normal colour there.
+
 ## 0.11.2
 
 The balance is a vivid blue, the same on light and dark pages.

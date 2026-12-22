@@ -85,6 +85,7 @@ Add a test for what you change. The JavaScript tests load the built `plugin.js`,
 - Never read a sign-in token, another application's files or a browser cookie. Never return a key, a path or a raw error text to the page.
 - Use documented Hermes imports only. The exceptions are `readers._model_rows` and the price lookup in `spend.py`.
 - Do not write to the user's settings except through the commands.
+- Colours must stay apart with red-green colour blindness (protanopia): balance and *expires unused* are blue and orange for that reason. Do not make the balance green by default, and use no purple. The balance must also differ from the empty track in lightness.
 - The page is kept simple on purpose. No advice on what the user should do, and no text that repeats what the row shows.
 
 ## Facts that are easy to get wrong

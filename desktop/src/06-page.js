@@ -33,7 +33,7 @@ const sizes = { ring: [40, 60, 48], bar: [28, 44, 32] }
 const presets = {
   theme: {},
   sea: { pool: '#45b8db', pace: '#efcb55', loss: '#ec7949', blocked: '#68758a' },
-  forest: { pool: '#60c393', pace: '#ac8dea', loss: '#dd8742', blocked: '#65716d' }
+  forest: { pool: '#60c393', loss: '#dd8742', blocked: '#65716d' }
 }
 function lookOf(prefs) {
   const saved = prefs.get('look', {}), base = {}

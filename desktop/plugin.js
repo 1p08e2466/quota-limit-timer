@@ -141,7 +141,7 @@ const css = `
 .qlt .warn{padding:9px 12px;background:var(--tint);border-left:3px solid var(--ui-accent);margin:9px 0}
 .qlt strong{font-family:var(--digits);font-variant-numeric:tabular-nums}
 .qlt [hidden]{display:none!important}
-.qlt .quotas{--pool:oklch(.66 .17 243);--loss:var(--ui-orange);--blocked:oklch(from color-mix(in srgb,CanvasText 55%,Canvas) calc(l - .12) c h);--empty:color-mix(in srgb,currentColor 11%,transparent);font-variant-numeric:tabular-nums}
+.qlt .quotas{--pool:oklch(.70 .155 235);--loss:var(--ui-orange);--blocked:oklch(from color-mix(in srgb,CanvasText 55%,Canvas) calc(l - .12) c h);--empty:color-mix(in srgb,currentColor 11%,transparent);font-variant-numeric:tabular-nums}
 .qlt .qpanel,.qlt .qheaders{display:grid;grid-template-columns:clamp(120px,18cqw,190px) calc(var(--ring,48px) + 64px) minmax(0,1fr);align-items:center;gap:6px 12px}
 .qlt .qpanel{border-top:1px solid var(--line);padding:9px 0}
 .qlt .qpanel:hover{background:color-mix(in srgb,currentColor 3%,transparent)}
@@ -688,7 +688,7 @@ const sizes = { ring: [40, 60, 48], bar: [28, 44, 32] }
 const presets = {
   theme: {},
   sea: { pool: '#45b8db', pace: '#efcb55', loss: '#ec7949', blocked: '#68758a' },
-  forest: { pool: '#60c393', pace: '#ac8dea', loss: '#dd8742', blocked: '#65716d' }
+  forest: { pool: '#60c393', loss: '#dd8742', blocked: '#65716d' }
 }
 function lookOf(prefs) {
   const saved = prefs.get('look', {}), base = {}
@@ -902,7 +902,7 @@ function StripSettings({ prefs, look, contracts }) {
 }
 
 const stripCss = `
-.qls{--pool:oklch(.66 .17 243);--loss:var(--ui-orange);--blocked:oklch(from color-mix(in srgb,CanvasText 55%,Canvas) calc(l - .12) c h);--empty:color-mix(in srgb,currentColor 11%,transparent);display:inline-flex;align-items:center;gap:10px;min-width:0;height:100%;padding:0 6px;overflow:hidden;border:0;background:transparent;color:inherit;font-size:11px;font-variant-numeric:tabular-nums;white-space:nowrap;cursor:pointer}
+.qls{--pool:oklch(.70 .155 235);--loss:var(--ui-orange);--blocked:oklch(from color-mix(in srgb,CanvasText 55%,Canvas) calc(l - .12) c h);--empty:color-mix(in srgb,currentColor 11%,transparent);display:inline-flex;align-items:center;gap:10px;min-width:0;height:100%;padding:0 6px;overflow:hidden;border:0;background:transparent;color:inherit;font-size:11px;font-variant-numeric:tabular-nums;white-space:nowrap;cursor:pointer}
 .qls:is(:hover,[data-state=open]){background:var(--chrome-action-hover)}
 .qls span{display:inline-flex;align-items:center;gap:4px;min-width:0}.qls .sName{display:block;overflow:hidden;text-overflow:ellipsis;font-weight:600;color:var(--ui-text-secondary)}
 .qls .sPool{gap:8px}.qls .old{opacity:.5}

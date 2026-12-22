@@ -14,7 +14,7 @@ const css = `
 .qlt .warn{padding:9px 12px;background:var(--tint);border-left:3px solid var(--ui-accent);margin:9px 0}
 .qlt strong{font-family:var(--digits);font-variant-numeric:tabular-nums}
 .qlt [hidden]{display:none!important}
-.qlt .quotas{--pool:oklch(.66 .17 243);--loss:var(--ui-orange);--blocked:oklch(from color-mix(in srgb,CanvasText 55%,Canvas) calc(l - .12) c h);--empty:color-mix(in srgb,currentColor 11%,transparent);font-variant-numeric:tabular-nums}
+.qlt .quotas{--pool:oklch(.70 .155 235);--loss:var(--ui-orange);--blocked:oklch(from color-mix(in srgb,CanvasText 55%,Canvas) calc(l - .12) c h);--empty:color-mix(in srgb,currentColor 11%,transparent);font-variant-numeric:tabular-nums}
 .qlt .qpanel,.qlt .qheaders{display:grid;grid-template-columns:clamp(120px,18cqw,190px) calc(var(--ring,48px) + 64px) minmax(0,1fr);align-items:center;gap:6px 12px}
 .qlt .qpanel{border-top:1px solid var(--line);padding:9px 0}
 .qlt .qpanel:hover{background:color-mix(in srgb,currentColor 3%,transparent)}
